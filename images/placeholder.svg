@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="BOM サロン イメージプレースホルダー">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F5"/>
+      <stop offset="100%" stop-color="#EFE9E0"/>
+    </linearGradient>
+    <linearGradient id="sageGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#7D8E74" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#C8A98E" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgGrad)"/>
+  <circle cx="400" cy="270" r="148" fill="url(#sageGrad)"/>
+  <circle cx="400" cy="270" r="148" fill="none" stroke="#C8A98E" stroke-width="1.5" stroke-opacity="0.55"/>
+  <!-- Steam & botanical motif -->
+  <g fill="none" stroke="#7D8E74" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M365 250 C355 230, 375 210, 365 190"/>
+    <path d="M400 242 C390 220, 412 198, 400 176"/>
+    <path d="M435 250 C425 230, 445 210, 435 190"/>
+    <path d="M342 292 C365 335, 435 335, 458 292 Z" fill="#7D8E74" fill-opacity="0.14"/>
+    <path d="M334 292 H466"/>
+    <path d="M400 292 C390 272, 372 264, 362 276 C374 286, 388 290, 400 292 Z" fill="#7D8E74" fill-opacity="0.24"/>
+    <path d="M400 292 C410 272, 428 264, 438 276 C426 286, 412 290, 400 292 Z" fill="#7D8E74" fill-opacity="0.24"/>
+  </g>
+  <text x="400" y="388" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="22" font-weight="500" letter-spacing="4" fill="#3D3834">BOM PHOTO PLACEHOLDER</text>
+  <text x="400" y="420" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-size="14" letter-spacing="1.5" fill="#6E665F">よもぎ蒸しサロン BOM（ボム） 仮画像</text>
+</svg>

@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ご予約・アクセス｜よもぎ蒸しサロン BOM（ボム）愛知県岩倉市</title>
+  <meta name="description" content="愛知県岩倉市・岩倉駅徒歩3分のよもぎ蒸しサロン「BOM（ボム）」のご予約・アクセスページ。Web仮予約フォームまたは公式LINEより簡単にご予約いただけます。営業時間11:00〜22:00。">
+  <meta property="og:title" content="ご予約・アクセス｜よもぎ蒸しサロン BOM（ボム）">
+  <meta property="og:description" content="Web仮予約フォームと公式LINEの2つの予約方法をご用意。岩倉駅徒歩3分・22:00まで営業しています。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/placeholder.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">メインコンテンツへ移動</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="BOM（ボム）ホームへ">
+        <span class="brand-logo__mark">BOM</span>
+        <span class="brand-logo__sub">よもぎ蒸しサロン</span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="メニューを開く"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">ホーム</a></li>
+          <li><a href="team.html" class="nav-link">サロン・初めての方</a></li>
+          <li><a href="services.html" class="nav-link">メニュー・料金</a></li>
+          <li><a href="contact.html" class="nav-link active" aria-current="page">ご予約・アクセス</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a href="contact.html?menu=trial#reservation" class="btn btn--primary btn--block">初回お試し予約</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div id="nav-backdrop" class="nav-backdrop" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-heading__eyebrow">RESERVATION &amp; ACCESS</span>
+        <h1 class="page-hero__title">ご予約・店舗アクセス</h1>
+        <p class="page-hero__lead">
+          Webフォームでの仮予約、または公式LINEでのメッセージ予約・事前相談を承っております。
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. ご予約セクション -->
+    <section id="reservation" class="section section--surface" aria-labelledby="reservation-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">RESERVATION</span>
+          <h2 id="reservation-title" class="section-heading__title">ご予約方法</h2>
+          <div class="section-heading__line" aria-hidden="true"></div>
+          <p class="section-heading__lead">
+            Webフォームから送信いただいた内容は「仮予約」として受付し、店舗からの折り返しご連絡をもって予約確定となります。
+          </p>
+        </div>
+
+        <div class="reservation-grid">
+          <!-- LINE予約導線 -->
+          <aside class="line-box" aria-labelledby="line-box-title">
+            <span class="badge badge--sage" style="align-self: flex-start;">スピーディーにやり取り</span>
+            <h3 id="line-box-title" class="feature-card__title">LINEでメッセージ予約・相談</h3>
+            <p class="feature-card__text">
+              「お名前・ご希望日時・ご希望コース」をメッセージでお送りいただくだけで簡単にご予約できます。コース選びや体調についてのご質問もLINEからお気軽にどうぞ。
+            </p>
+            <div class="media-frame media-frame--card">
+              <img
+                src="images/placeholder.svg"
+                alt="公式LINE予約の案内イメージ（プレースホルダー）"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <!-- TODO: 確定した公式LINE URLへ差し替え -->
+            <a href="https://line.me/" target="_blank" rel="noopener noreferrer" class="btn btn--line btn--block">
+              LINEでメッセージ予約・相談
+            </a>
+            <p class="form-hint">※別タブで公式LINE画面が開きます。</p>
+          </aside>
+
+          <!-- Web簡易予約フォーム -->
+          <div class="form-card">
+            <h3 class="feature-card__title" style="margin-bottom: 8px;">Webフォームで仮予約</h3>
+            <p class="form-hint" style="margin-bottom: 20px;">
+              必要事項をご入力のうえ「入力内容を確認する」へお進みください。
+            </p>
+
+            <form id="reservation-form" novalidate>
+              <!-- ボット対策ハニーポット -->
+              <div class="sr-only" aria-hidden="true">
+                <label for="res-website">Website</label>
+                <input type="text" id="res-website" name="website" tabindex="-1" autocomplete="off">
+              </div>
+
+              <!-- Step 1: 入力画面 -->
+              <div id="form-step-input" class="form-grid">
+                <div class="form-group">
+                  <label for="res-name" class="form-label">
+                    お名前 <span class="tag-required">必須</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="res-name"
+                    name="name"
+                    class="form-control"
+                    placeholder="例：山田 花子"
+                    maxlength="50"
+                    autocomplete="name"
+                    required
+                  >
+                  <p id="err-name" class="form-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-contact" class="form-label">
+                    ご連絡先（メールアドレスまたは電話番号） <span class="tag-required">必須</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="res-contact"
+                    name="contact"
+                    class="form-control"
+                    placeholder="例：hanako@example.com または 090-1234-5678"
+                    required
+                  >
+                  <p class="form-hint">店舗からの折り返し連絡（予約確定のご連絡）に使用いたします。</p>
+                  <p id="err-contact" class="form-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-menu" class="form-label">
+                    ご希望メニュー <span class="tag-required">必須</span>
+                  </label>
+                  <select id="res-menu" name="menu" class="form-control" required>
+                    <option value="">メニューをお選びください</option>
+                    <option value="trial">初回お試しコース（3,500円 / 40分）</option>
+                    <option value="regular">通常コース（4,800円 / 40分）</option>
+                    <option value="pair">ペア割（9,000円 / 2名40分）</option>
+                    <option value="ticket">回数券のご相談・初回購入</option>
+                  </select>
+                  <p id="err-menu" class="form-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-option" class="form-label">
+                    ご希望オプション <span class="tag-required">必須</span>
+                  </label>
+                  <select id="res-option" name="option" class="form-control" required>
+                    <option value="none">なし</option>
+                    <option value="footbath">足湯オプション</option>
+                    <option value="rose">ローズのよもぎオプション</option>
+                    <option value="both">両方希望</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <span class="form-label">
+                    第1希望日時 <span class="tag-required">必須</span>
+                  </span>
+                  <div class="form-row-2">
+                    <div>
+                      <label for="res-date-1" class="sr-only">第1希望日</label>
+                      <input type="date" id="res-date-1" name="date1" class="form-control" required>
+                    </div>
+                    <div>
+                      <label for="res-time-1" class="sr-only">第1希望時間帯</label>
+                      <select id="res-time-1" name="time1" class="form-control" required>
+                        <option value="">時間帯を選択</option>
+                        <option value="11:00">11:00〜13:00</option>
+                        <option value="13:00">13:00〜15:00</option>
+                        <option value="15:00">15:00〜17:00</option>
+                        <option value="17:00">17:00〜19:00</option>
+                        <option value="19:00">19:00〜21:00</option>
+                      </select>
+                    </div>
+                  </div>
+                  <p id="err-datetime1" class="form-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <span class="form-label">
+                    第2希望日時 <span class="tag-optional">任意</span>
+                  </span>
+                  <div class="form-row-2">
+                    <div>
+                      <label for="res-date-2" class="sr-only">第2希望日</label>
+                      <input type="date" id="res-date-2" name="date2" class="form-control">
+                    </div>
+                    <div>
+                      <label for="res-time-2" class="sr-only">第2希望時間帯</label>
+                      <select id="res-time-2" name="time2" class="form-control">
+                        <option value="">時間帯を選択</option>
+                        <option value="11:00">11:00〜13:00</option>
+                        <option value="13:00">13:00〜15:00</option>
+                        <option value="15:00">15:00〜17:00</option>
+                        <option value="17:00">17:00〜19:00</option>
+                        <option value="19:00">19:00〜21:00</option>
+                      </select>
+                    </div>
+                  </div>
+                  <p id="err-datetime2" class="form-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-notes" class="form-label">
+                    備考・お悩み・ご質問 <span class="tag-optional">任意</span>
+                  </label>
+                  <textarea
+                    id="res-notes"
+                    name="notes"
+                    class="form-control"
+                    maxlength="500"
+                    placeholder="冷えやむくみなど気になるお悩み、初回で不安な点などがあればご記入ください（500文字以内）"
+                  ></textarea>
+                  <p id="err-notes" class="form-error" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label class="checkbox-wrap">
+                    <input type="checkbox" id="res-privacy" name="privacy" required>
+                    <span>
+                      <button type="button" class="text-link" data-open-privacy>個人情報の取り扱い</button>に同意する（予約受付・ご連絡のみに使用します）
+                    </span>
+                  </label>
+                  <p id="err-privacy" class="form-error" role="alert"></p>
+                </div>
+
+                <div class="form-actions">
+                  <button type="button" id="btn-to-confirm" class="btn btn--primary btn--block">
+                    入力内容を確認する
+                  </button>
+                </div>
+              </div>
+
+              <!-- Step 2: 確認画面 -->
+              <div id="form-step-confirm" hidden>
+                <div class="status-banner">
+                  <p style="font-weight: 700;">ご入力内容をご確認ください</p>
+                  <p style="font-size: 0.88rem; color: var(--color-text-muted);">
+                    間違いがなければ「この内容で仮予約を送信する」を押してください。
+                  </p>
+                </div>
+
+                <dl id="confirm-summary-list" class="confirm-list"></dl>
+
+                <div class="form-actions">
+                  <button type="button" id="btn-back-to-input" class="btn btn--ghost">修正する</button>
+                  <button type="submit" id="btn-final-submit" class="btn btn--primary">この内容で仮予約を送信する</button>
+                </div>
+              </div>
+
+              <!-- Step 3: 完了画面 -->
+              <div id="form-step-complete" hidden>
+                <div class="status-banner">
+                  <p style="font-weight: 700; font-size: 1.05rem; margin-bottom: 6px;">仮予約のリクエストを受け付けました</p>
+                  <p style="font-size: 0.92rem;">
+                    このたびはよもぎ蒸しサロン BOM（ボム）への仮予約ありがとうございます。<br>
+                    店舗にて空き状況を確認のうえ、ご入力いただいたご連絡先へ折り返しご連絡いたします。<strong>店舗からの連絡をもって予約確定</strong>となりますので、今しばらくお待ちください。
+                  </p>
+                </div>
+                <p class="form-hint" style="margin-bottom: 18px;">
+                  ※お急ぎの場合や当日の変更は、公式LINEからもご連絡いただけます。
+                </p>
+                <button type="button" id="btn-reset-form" class="btn btn--secondary">別の日程で入力し直す</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. アクセス・店舗情報 -->
+    <section id="access" class="section section--soft" aria-labelledby="access-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">ACCESS</span>
+          <h2 id="access-title" class="section-heading__title">店舗情報・アクセス</h2>
+          <div class="section-heading__line" aria-hidden="true"></div>
+        </div>
+
+        <div class="access-grid">
+          <div class="card">
+            <dl class="info-dl">
+              <div class="info-dl__row">
+                <dt>サロン名</dt>
+                <dd>よもぎ蒸しサロン BOM（ボム）</dd>
+              </div>
+              <div class="info-dl__row">
+                <dt>所在地</dt>
+                <dd>愛知県岩倉市（名鉄犬山線「岩倉駅」から徒歩3分）<br><span class="form-hint">※詳細な番地・建物名はご予約確定時にお知らせいたします（確定後掲載予定）。</span></dd>
+              </div>
+              <div class="info-dl__row">
+                <dt>営業時間</dt>
+                <dd>11:00〜22:00</dd>
+              </div>
+              <div class="info-dl__row">
+                <dt>お支払い方法</dt>
+                <dd>現金 / クレジットカード / QR決済</dd>
+              </div>
+              <div class="info-dl__row">
+                <dt>設備・特徴</dt>
+                <dd>温度調整可能・手ぶら来店OK（専用マント・タオル・お水あり）・無理な勧誘一切なし</dd>
+              </div>
+            </dl>
+          </div>
+
+          <!-- TODO: 店舗詳細住所確定後、Googleマップ埋め込みiframeへ差し替え -->
+          <div class="map-placeholder" role="region" aria-label="アクセスマップエリア">
+            <p style="font-weight: 700; color: var(--color-text-main);">Googleマップ表示エリア</p>
+            <p style="font-size: 0.9rem;">
+              愛知県岩倉市（岩倉駅から徒歩3分）<br>
+              ※詳細住所・地図座標の確定後にマップを表示します。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- プライバシーポリシーモーダル -->
+  <div id="privacy-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="privacy-modal-title" style="font-size: 1.15rem; font-weight: 700;">個人情報の取り扱いについて</h2>
+        <button type="button" class="modal-close" data-close-privacy aria-label="閉じる">&times;</button>
+      </div>
+      <div style="font-size: 0.9rem; color: var(--color-text-muted); display: grid; gap: 12px;">
+        <p>よもぎ蒸しサロン BOM（ボム）は、お客様からお預かりする個人情報を以下の目的のみに利用し、適切に管理いたします。</p>
+        <ul class="check-list">
+          <li>ご予約の受付、空き状況の確認、および予約確定のご連絡</li>
+          <li>ご来店前の事前相談・お問い合わせへのご回答</li>
+        </ul>
+        <p>法令に基づく場合を除き、ご本人の同意なく第三者へ個人情報を提供することはありません。</p>
+      </div>
+      <div style="margin-top: 20px; text-align: right;">
+        <button type="button" class="btn btn--primary" data-close-privacy>確認して閉じる</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">BOM（ボム）</p>
+          <p class="footer-meta">
+            よもぎ蒸しサロン<br>
+            愛知県岩倉市（岩倉駅から徒歩3分）<br>
+            営業時間：11:00〜22:00
+          </p>
+        </div>
+        <nav aria-label="フッターナビゲーション">
+          <ul class="footer-nav">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="team.html">サロン・初めての方</a></li>
+            <li><a href="services.html">メニュー・料金</a></li>
+            <li><a href="contact.html">ご予約・アクセス</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>お支払い方法：現金 / クレジットカード / QR決済</p>
+        <p>&copy; 2026 よもぎ蒸しサロン BOM（ボム）. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-cta" role="region" aria-label="クイック予約バー">
+    <a href="#reservation" class="btn btn--primary">Webで仮予約</a>
+    <!-- TODO: 確定した公式LINE URLへ差し替え -->
+    <a href="https://line.me/" target="_blank" rel="noopener noreferrer" class="btn btn--line">LINEで予約</a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

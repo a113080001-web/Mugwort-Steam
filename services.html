@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>メニュー・料金・FAQ｜よもぎ蒸しサロン BOM（ボム）岩倉駅徒歩3分</title>
+  <meta name="description" content="よもぎ蒸しサロン BOM（ボム）の料金表。初回お試し3,500円、通常4,800円、ペア割9,000円（各40分）。新規限定3回券〜24回券、足湯・ローズオプション、お支払い方法、よくある質問をご案内します。">
+  <meta property="og:title" content="メニュー・料金・FAQ｜よもぎ蒸しサロン BOM（ボム）">
+  <meta property="og:description" content="明朗会計の都度払い（初回3,500円〜）と、シェア可能な回数券プラン。Google口コミ・お友達紹介特典もご用意しています。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/placeholder.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">メインコンテンツへ移動</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo" aria-label="BOM（ボム）ホームへ">
+        <span class="brand-logo__mark">BOM</span>
+        <span class="brand-logo__sub">よもぎ蒸しサロン</span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="メニューを開く"
+      >
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="メインナビゲーション">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">ホーム</a></li>
+          <li><a href="team.html" class="nav-link">サロン・初めての方</a></li>
+          <li><a href="services.html" class="nav-link active" aria-current="page">メニュー・料金</a></li>
+          <li><a href="contact.html" class="nav-link">ご予約・アクセス</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a href="contact.html?menu=trial#reservation" class="btn btn--primary btn--block">初回お試し予約</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div id="nav-backdrop" class="nav-backdrop" aria-hidden="true"></div>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-heading__eyebrow">MENU &amp; PRICING</span>
+        <h1 class="page-hero__title">メニュー・料金・回数券</h1>
+        <p class="page-hero__lead">
+          表示価格はすべて税込です。無理な勧誘は一切ございませんので、都度払いからお気軽にお試しいただけます。
+        </p>
+      </div>
+    </section>
+
+    <!-- 1. 都度払いメニュー -->
+    <section class="section section--surface" aria-labelledby="single-menu-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">SINGLE SESSION</span>
+          <h2 id="single-menu-title" class="section-heading__title">都度払いメニュー（40分）</h2>
+          <div class="section-heading__line" aria-hidden="true"></div>
+          <p class="section-heading__lead">
+            7種類のよもぎブレンドをご用意しています。お悩みやその日の体調に合わせてお選びいただけます（詳しい内容はご来店時にカウンセリングしながらご案内します）。
+          </p>
+        </div>
+
+        <div class="grid grid--3">
+          <article class="card price-card price-card--featured">
+            <div class="price-card__header">
+              <span class="badge badge--accent" style="align-self: flex-start;">初めての方おすすめ</span>
+              <h3 class="price-card__title">初回お試しコース</h3>
+              <p class="price-card__price">3,500円<span class="price-card__unit">（税込）/ 40分</span></p>
+              <p class="price-card__desc">
+                まずはBOMのよもぎ蒸しを体感してみたい方向けの特別価格プラン。温度調整や手ぶら来店にも対応しています。
+              </p>
+            </div>
+            <a href="contact.html?menu=trial#reservation" class="btn btn--primary btn--block">このコースで仮予約</a>
+          </article>
+
+          <article class="card price-card">
+            <div class="price-card__header">
+              <span class="badge badge--sage" style="align-self: flex-start;">全7種から選択可</span>
+              <h3 class="price-card__title">通常コース</h3>
+              <p class="price-card__price">4,800円<span class="price-card__unit">（税込）/ 40分</span></p>
+              <p class="price-card__desc">
+                7種類のよもぎブレンドから、ご来店時の体調や気分に合わせてお選びいただけるスタンダードな1回利用コースです。
+              </p>
+            </div>
+            <a href="contact.html?menu=regular#reservation" class="btn btn--secondary btn--block">このコースで仮予約</a>
+          </article>
+
+          <article class="card price-card">
+            <div class="price-card__header">
+              <span class="badge badge--soft" style="align-self: flex-start;">2名同時利用でお得</span>
+              <h3 class="price-card__title">ペア割コース</h3>
+              <p class="price-card__price">9,000円<span class="price-card__unit">（税込・2名合計）/ 40分</span></p>
+              <p class="price-card__desc">
+                お1人あたり4,500円。ご友人・ご家族・カップルなど、2名様で一緒にゆったりよもぎ蒸しをお楽しみいただけます。
+              </p>
+            </div>
+            <a href="contact.html?menu=pair#reservation" class="btn btn--secondary btn--block">このコースで仮予約</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 回数券プラン -->
+    <section class="section section--soft" aria-labelledby="ticket-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">TICKET PLANS</span>
+          <h2 id="ticket-title" class="section-heading__title">お得な回数券プラン</h2>
+          <div class="section-heading__line" aria-hidden="true"></div>
+          <p class="section-heading__lead">
+            継続して温活ケアを続けたい方向けの回数券です（1回40分・通常4,800円基準）。
+          </p>
+        </div>
+
+        <!-- モバイル用カード表示 -->
+        <div class="ticket-cards">
+          <article class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+              <h3 class="price-card__title">新規限定 3回券</h3>
+              <span class="badge badge--soft">初回ご来店限定</span>
+            </div>
+            <div class="ticket-card__row"><span class="ticket-card__label">販売価格（税込）</span><span class="ticket-card__value">11,400円</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">1回あたり単価</span><span class="ticket-card__value">3,800円（1,000円お得）</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">有効期限目安</span><span class="ticket-card__value">1.5ヶ月（45日）</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">選べるよもぎ</span><span class="ticket-card__value">一部限定（例：3種から選択）</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">シェア可否</span><span class="ticket-card__value">シェア不可（ご本人様のみ）</span></div>
+          </article>
+
+          <article class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+              <h3 class="price-card__title">6回券</h3>
+              <span class="badge badge--sage">シェア可能</span>
+            </div>
+            <div class="ticket-card__row"><span class="ticket-card__label">販売価格（税込）</span><span class="ticket-card__value">26,400円</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">1回あたり単価</span><span class="ticket-card__value">4,400円（400円お得）</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">有効期限目安</span><span class="ticket-card__value">3ヶ月</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">選べるよもぎ</span><span class="ticket-card__value">全7種類から選択可</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">シェア可否</span><span class="ticket-card__value">ご家族・ご友人とシェア可能</span></div>
+          </article>
+
+          <article class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+              <h3 class="price-card__title">12回券</h3>
+              <span class="badge badge--sage">シェア可能</span>
+            </div>
+            <div class="ticket-card__row"><span class="ticket-card__label">販売価格（税込）</span><span class="ticket-card__value">50,400円</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">1回あたり単価</span><span class="ticket-card__value">4,200円（600円お得）</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">有効期限目安</span><span class="ticket-card__value">6ヶ月</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">選べるよもぎ</span><span class="ticket-card__value">全7種類から選択可</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">シェア可否</span><span class="ticket-card__value">ご家族・ご友人とシェア可能</span></div>
+          </article>
+
+          <article class="card">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+              <h3 class="price-card__title">24回券</h3>
+              <span class="badge badge--sage">シェア可能</span>
+            </div>
+            <div class="ticket-card__row"><span class="ticket-card__label">販売価格（税込）</span><span class="ticket-card__value">96,000円</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">1回あたり単価</span><span class="ticket-card__value">4,000円（800円お得）</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">有効期限目安</span><span class="ticket-card__value">12ヶ月（1年）</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">選べるよもぎ</span><span class="ticket-card__value">全7種類から選択可</span></div>
+            <div class="ticket-card__row"><span class="ticket-card__label">シェア可否</span><span class="ticket-card__value">ご家族・ご友人とシェア可能</span></div>
+          </article>
+        </div>
+
+        <!-- タブレット・PC用テーブル表示 -->
+        <div class="ticket-table-wrap">
+          <table class="ticket-table">
+            <thead>
+              <tr>
+                <th scope="col">プラン名</th>
+                <th scope="col">回数</th>
+                <th scope="col">販売価格（税込）</th>
+                <th scope="col">1回あたり単価</th>
+                <th scope="col">有効期限目安</th>
+                <th scope="col">選べるよもぎ</th>
+                <th scope="col">シェア可否</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>新規限定 3回券</strong></td>
+                <td>3回</td>
+                <td><strong>11,400円</strong></td>
+                <td>3,800円（1,000円お得）</td>
+                <td>1.5ヶ月（45日）</td>
+                <td>一部限定（例：3種から選択）</td>
+                <td>シェア不可（ご本人様のみ）</td>
+              </tr>
+              <tr>
+                <td><strong>6回券</strong></td>
+                <td>6回</td>
+                <td><strong>26,400円</strong></td>
+                <td>4,400円（400円お得）</td>
+                <td>3ヶ月</td>
+                <td>全7種類から選択可</td>
+                <td><strong>シェア可能</strong></td>
+              </tr>
+              <tr>
+                <td><strong>12回券</strong></td>
+                <td>12回</td>
+                <td><strong>50,400円</strong></td>
+                <td>4,200円（600円お得）</td>
+                <td>6ヶ月</td>
+                <td>全7種類から選択可</td>
+                <td><strong>シェア可能</strong></td>
+              </tr>
+              <tr>
+                <td><strong>24回券</strong></td>
+                <td>24回</td>
+                <td><strong>96,000円</strong></td>
+                <td>4,000円（800円お得）</td>
+                <td>12ヶ月（1年）</td>
+                <td>全7種類から選択可</td>
+                <td><strong>シェア可能</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="notice-box">
+          <p class="notice-box__title">回数券についての注意事項</p>
+          <ul class="check-list">
+            <li>新規限定3回券は初回ご来店時（新規のお客様）のみご購入いただけます。選べるよもぎの種類が一部限定となり、ご家族・ご友人とのシェアはできません。</li>
+            <li>6回券・12回券・24回券はご家族やご友人とのシェア利用が可能です。</li>
+          </ul>
+          <div style="margin-top: 16px;">
+            <a href="contact.html?menu=ticket#reservation" class="btn btn--secondary">回数券のご相談・仮予約へ</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 追加オプション・お支払い方法・特典 -->
+    <section class="section section--surface" aria-labelledby="options-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">OPTIONS &amp; BENEFITS</span>
+          <h2 id="options-title" class="section-heading__title">追加オプション・お支払い・特典</h2>
+          <div class="section-heading__line" aria-hidden="true"></div>
+        </div>
+
+        <div class="grid grid--2" style="margin-bottom: 24px;">
+          <article class="card">
+            <div class="media-frame media-frame--card" style="margin-bottom: 16px;">
+              <img
+                src="images/placeholder.svg"
+                alt="足湯オプションのイメージ（プレースホルダー）"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <span class="badge badge--soft" style="margin-bottom: 8px;">別途追加料金</span>
+            <h3 class="feature-card__title">足湯オプション</h3>
+            <p class="feature-card__text">
+              冷えが強い方や、よりスムーズに発汗を促したい方におすすめの追加メニューです。（追加料金の詳細は店頭またはご予約時にご案内いたします）
+            </p>
+          </article>
+
+          <article class="card">
+            <div class="media-frame media-frame--card" style="margin-bottom: 16px;">
+              <img
+                src="images/placeholder.svg"
+                alt="ローズのよもぎオプションのイメージ（プレースホルダー）"
+                width="800"
+                height="600"
+                loading="lazy"
+              >
+            </div>
+            <span class="badge badge--soft" style="margin-bottom: 8px;">別途追加料金</span>
+            <h3 class="feature-card__title">ローズのよもぎオプション</h3>
+            <p class="feature-card__text">
+              華やかなローズの香りに包まれながら、ゆったりと美容ケアを楽しみたい方向けのオプションです。（追加料金の詳細は店頭またはご予約時にご案内いたします）
+            </p>
+          </article>
+        </div>
+
+        <div class="grid grid--2">
+          <article class="card card--soft">
+            <h3 class="feature-card__title" style="margin-bottom: 8px;">対応お支払い方法</h3>
+            <p class="feature-card__text">都度払い・回数券ともに以下の決済方法をご利用いただけます。</p>
+            <div class="payment-tags">
+              <span class="payment-tag">現金</span>
+              <span class="payment-tag">クレジットカード</span>
+              <span class="payment-tag">QR決済</span>
+            </div>
+          </article>
+
+          <article class="card card--soft">
+            <span class="badge badge--accent" style="margin-bottom: 8px;">ご来店・紹介特典</span>
+            <h3 class="feature-card__title" style="margin-bottom: 8px;">美容パックをプレゼント</h3>
+            <ul class="check-list">
+              <li>Google口コミをご投稿いただいた方に<strong>美容パックをプレゼント</strong></li>
+              <li>お友達をご紹介いただいた方に<strong>美容パックをプレゼント</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. よくある質問（FAQ） -->
+    <section id="faq" class="section section--soft" aria-labelledby="faq-title">
+      <div class="container">
+        <div class="section-heading">
+          <span class="section-heading__eyebrow">FAQ</span>
+          <h2 id="faq-title" class="section-heading__title">よくある質問</h2>
+          <div class="section-heading__line" aria-hidden="true"></div>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1">
+              <span>サウナは熱すぎて苦手なのですが、大丈夫でしょうか？</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-1" class="faq-panel" hidden>
+              はい、ご安心ください。よもぎ蒸しは頭をマントの外に出して首から下を温めるため、サウナのような息苦しさがありません。また、施術中もお客様のお好みに合わせてこまめに温度調整が可能です。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+              <span>持ち物や服装の指定はありますか？</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              専用マント、タオル、お水などはサロンでご用意しておりますので、手ぶらでご来店いただけます。お着替えしやすい普段通りの服装でお越しください（施術後のメイク直しが必要な場合は普段お使いのコスメをご持参ください）。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+              <span>回数券はご家族や友人とシェアできますか？</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              6回券・12回券・24回券はご家族やご友人とのシェア利用が可能です。なお、新規限定3回券のみご本人様限定（シェア不可）となっております。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+              <span>生理中でも利用できますか？</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" hidden>
+              生理中のご利用につきましては、体調や衛生面を考慮し原則として生理終了後のご来店をおすすめしております。日程変更も柔軟に対応しておりますので、ご予約前・ご予約後ともに遠慮なくご相談ください。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+              <span>2名同時に利用することはできますか？</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-5" class="faq-panel" hidden>
+              はい、「ペア割（9,000円・税込 / 2名合計・40分）」をご用意しております。お1人あたり4,500円で2名様同時にリラックスしながらご利用いただけます。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6">
+              <span>当日の所要時間はどのくらいですか？</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-6" class="faq-panel" hidden>
+              よもぎ蒸しの施術時間40分に加え、カウンセリング・お着替え・お支度を含め、トータルで約60分〜70分ほど見ていただくと安心です。
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7">
+              <span>支払い方法と、強引な勧誘がないか気になります。</span>
+              <span class="faq-trigger__icon" aria-hidden="true">+</span>
+            </button>
+            <div id="faq-panel-7" class="faq-panel" hidden>
+              現金・クレジットカード・QR決済に対応しています。また、BOM（ボム）では無理な勧誘や回数券の押し売りは一切行っておりませんので、安心してお試しください。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">BOM（ボム）</p>
+          <p class="footer-meta">
+            よもぎ蒸しサロン<br>
+            愛知県岩倉市（岩倉駅から徒歩3分）<br>
+            営業時間：11:00〜22:00
+          </p>
+        </div>
+        <nav aria-label="フッターナビゲーション">
+          <ul class="footer-nav">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="team.html">サロン・初めての方</a></li>
+            <li><a href="services.html">メニュー・料金</a></li>
+            <li><a href="contact.html">ご予約・アクセス</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p>お支払い方法：現金 / クレジットカード / QR決済</p>
+        <p>&copy; 2026 よもぎ蒸しサロン BOM（ボム）. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating-cta" role="region" aria-label="クイック予約バー">
+    <a href="contact.html?menu=trial#reservation" class="btn btn--primary">Webで仮予約</a>
+    <!-- TODO: 確定した公式LINE URLへ差し替え -->
+    <a href="https://line.me/" target="_blank" rel="noopener noreferrer" class="btn btn--line">LINEで予約</a>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
